@@ -42,7 +42,7 @@
 <main>
   <h1>Privacy Policy – Cricket Indoor</h1>
   <p class="meta">Developer: Team Vesper &nbsp;·&nbsp; Android: com.teamvesper.cricketindoor &nbsp;·&nbsp; iOS: com.teamvesper.cricketindoorios<br>
-  Effective date: 7 October 2026 &nbsp;·&nbsp; Last updated: 27 November 2026</p>
+  Effective date: 7 October 2026 &nbsp;·&nbsp; Last updated: 1 December 2026</p>
 
   <p>This Privacy Policy explains how <strong>Cricket Indoor</strong> (“the Game”, “we”, “us”), a mobile
   cricket game made by Team Vesper, collects, uses, and deletes information when you play it. We have
@@ -78,6 +78,13 @@
     gameplay and optional live voice audio between participants in that room. Voice chat audio is
     streamed live only while your microphone is turned on and is <strong>not</strong> recorded or stored
     by us.</li>
+    <li><strong>Game progress (Cloud Firestore):</strong> For signed-in players, your progress is also saved
+    with your account so it is not lost if you change phones: your coins, the players and cards you own and
+    their levels, your team and chest slots, your match record (matches played, wins, ties) and experience
+    points.</li>
+    <li><strong>Notifications (Firebase Cloud Messaging):</strong> If you allow notifications, a push token for
+    your device is saved with your profile so the Game can tell you about friend requests and messages. You can
+    turn notifications off in your device settings at any time.</li>
   </ul>
 
   <h2>2. Information stored on your device</h2>
@@ -87,13 +94,16 @@
     <li>graphics quality tier and voice mic/speaker toggle preferences,</li>
     <li>Chat Rules acceptance, selected ground, and in-game shop/wallet progress (coins, gems, and unlocked items).</li>
   </ul>
-  <p>Local data stays on your device and is removed if you clear app data or uninstall the Game.</p>
+  <p>Local data stays on your device and is removed if you clear app data or uninstall the Game. For signed-in
+  players, the progress listed in section 1 is also kept with the account.</p>
 
   <h2>3. Device permissions</h2>
   <ul>
     <li><strong>Microphone (optional):</strong> Requested only when you turn on the microphone inside a
     private online room or match to talk with the other player. Microphone access is off by default and
     is not used outside online rooms/matches.</li>
+    <li><strong>Notifications (optional):</strong> Android asks you first. Used only for friend requests and
+    messages.</li>
     <li><strong>Vibration / Haptics:</strong> Used for short tactile feedback during gameplay and menus.</li>
   </ul>
   <p>The Game does not request access to your camera, precise location, contacts, or photos.</p>
@@ -102,7 +112,7 @@
   <p>To operate sign-in, friends, chat, and online multiplayer, the Game uses the following service
   providers under their respective privacy policies:</p>
   <ul>
-    <li><strong>Google Firebase (Authentication &amp; Cloud Firestore):</strong>
+    <li><strong>Google Firebase (Authentication, Cloud Firestore &amp; Cloud Messaging):</strong>
     <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a>
     and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
     Analytics and advertising ID collection by Firebase Analytics are disabled in the Game.</li>
